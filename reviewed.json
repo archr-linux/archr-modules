@@ -1,0 +1,1 @@
+{"serial": 1, "expires": 1801578807, "modules": [{"repo": "archr-linux/archr-module-bateria-detalhada", "digest": "sha256:823446196ab8c8857f71bde7708812853828cba53c87432db01f5f225b07b859"}, {"repo": "archr-linux/archr-module-perfil-cpu", "digest": "sha256:ad517cbfb8b246cf338c973097a78c6f21671ac81b2d06c1afc09722a76f143f"}]}
