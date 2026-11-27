@@ -1,6 +1,6 @@
 {
-  "serial": 7,
-  "expires": 1803596028,
+  "serial": 8,
+  "expires": 1803598591,
   "modules": [
     {
       "repo": "archr-linux/archr-module-bateria-detalhada",
@@ -16,7 +16,7 @@
     },
     {
       "repo": "archr-linux/archr-module-itchio",
-      "digest": "sha256:b3c20f5061fe1c82d3691e2b73eeb29915adf45b255f841312a3ee70da483762"
+      "digest": "sha256:00bd678638b56e6a7648e5a50c7412a1890040e04c42efe67d601cf2df83e4c5"
     },
     {
       "repo": "archr-linux/archr-module-desempenho",
