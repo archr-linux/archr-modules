@@ -1,6 +1,6 @@
 {
-  "serial": 9,
-  "expires": 1805847119,
+  "serial": 10,
+  "expires": 1806189543,
   "modules": [
     {
       "repo": "archr-linux/archr-module-bateria-detalhada",
@@ -12,7 +12,7 @@
     },
     {
       "repo": "archr-linux/archr-module-ajuste-cpu",
-      "digest": "sha256:7c5f42b6111d5d19371cb5e6c311da3b30eaf100154f0232586b7640a115cc41"
+      "digest": "sha256:4a9c12908077a30decb03447b4c5bc53bcfff12b78fc69ae8557c79304cd4817"
     },
     {
       "repo": "archr-linux/archr-module-itchio",
